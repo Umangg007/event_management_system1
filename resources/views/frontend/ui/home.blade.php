@@ -9,7 +9,7 @@
       <div class="absolute inset-0 bg-black/50"></div>
     </div>
     <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 min-h-screen flex flex-col justify-center py-32 sm:py-40">
-      <p class="text-purple-200 uppercase tracking-widest font-semibold">Kerala's #1 Exclusive Event Company</p>
+      <p class="text-purple-200 uppercase tracking-widest font-semibold">India's #1 Exclusive Event Company</p>
       <h1 class="mt-4 text-white text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight max-w-3xl">Partner with Perfect Events</h1>
       <div class="mt-8 flex flex-wrap items-center gap-2">
         <a href="#contact" class="inline-flex items-center justify-center rounded-full bg-purple-600 px-6 py-3 text-white font-semibold shadow-lg hover:bg-purple-700 transition-all duration-300 hover:shadow-xl hover:-translate-y-0.5">Contact Us</a>

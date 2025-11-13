@@ -2,8 +2,8 @@
   <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
     <div class="flex h-16 items-center justify-between rounded-full mt-3 px-4 md:px-6 transition-all duration-300">
       <a href="/" class="flex items-center gap-2">
-        <img src="https://dummyimage.com/40x40/6b46c1/ffffff&text=R" class="h-10 w-10 rounded-full" alt="Logo">
-        <span class="font-semibold text-lg">Radiant Occasions</span>
+        <img src="https://dummyimage.com/40x40/6b46c1/ffffff&text=P" class="h-10 w-10 rounded-full" alt="Logo">
+        <span class="font-semibold text-lg">Perfect Events</span>
       </a>
 
       <div class="hidden md:flex items-center gap-8">
